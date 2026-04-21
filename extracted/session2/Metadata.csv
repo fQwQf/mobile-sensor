@@ -1,0 +1,2 @@
+version,device name,recording epoch time,recording time,recording timezone,platform,appVersion,device id,sensors,sampleRateMs,standardisation,platform version
+3,24031PN0DC,1776336941088,2026-04-16_10-55-41,Asia/Shanghai,android,1.56.0,d07626c3-8654-49ea-bc29-88587d1fc3dd,Accelerometer|Gravity|Gyroscope|Orientation|Annotation|TotalAcceleration|GyroscopeUncalibrated|AccelerometerUncalibrated,10|10|10|10||10|10|10,false,36
